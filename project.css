@@ -1,0 +1,69 @@
+/* Research Section */
+.research-section {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 60px 10%;
+  background-color: #f8edeb; /* soft background */
+}
+
+.research-content {
+  flex: 1 1 50%;
+  color: #3b3b3b;
+}
+
+.research-content h2 {
+  font-size: 2.5rem;
+  color: #ff7b54; /* highlight */
+  margin-bottom: 15px;
+}
+
+.research-content h3 {
+  font-size: 1.6rem;
+  color: #d8a48f;
+  margin-bottom: 20px;
+}
+
+.research-content p {
+  font-size: 1rem;
+  line-height: 1.7;
+  margin-bottom: 15px;
+  color: #4a4a4a;
+}
+
+.research-image {
+  flex: 1 1 40%;
+  text-align: center;
+}
+
+.research-image img {
+  max-width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.caption {
+  font-size: 0.9rem;
+  margin-top: 10px;
+  color: #6b705c;
+  font-style: italic;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .research-section {
+    flex-direction: column;
+    padding: 40px 5%;
+  }
+
+  .research-content, 
+  .research-image {
+    flex: 1 1 100%;
+  }
+
+  .research-content h2 {
+    font-size: 2rem;
+  }
+}
